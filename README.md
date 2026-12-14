@@ -10,8 +10,6 @@ I just completed Deloitte Australia's Cyber Job Simulation on Forage. In the sim
  * Supported a client in a cyber security breach
  * Answered questions to identify suspicious user activity
 
-Dec 11, 2026
-Ntobeko Shange
 Two sessions look automated, and one of them is linked to a second session withmatching request times. Both need to be confirmed with the account owners.
 Part 1: Could an attacker reach the dashboard from the internet?
 The log cannot answer this on its own. Every entry comes from an internal address(192.168.0.x), and the log does not record how each request reached the server.
