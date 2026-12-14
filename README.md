@@ -10,9 +10,7 @@ I just completed Deloitte Australia's Cyber Job Simulation on Forage. In the sim
  * Supported a client in a cyber security breach
  * Answered questions to identify suspicious user activity
 
- automated polling
 Dec 11, 2026
-·
 Ntobeko Shange
 Two sessions look automated, and one of them is linked to a second session withmatching request times. Both need to be confirmed with the account owners.
 Part 1: Could an attacker reach the dashboard from the internet?
